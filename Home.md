@@ -12,7 +12,7 @@ The Consulting firm has 2 types of employees (for the sake of this application).
 
 Liaisons work on communicating with potential clients directly or through layers of third party vendors scouting for new positions/job on the job market.
 Contractors interview for the positions and once they get a job they are removed from the job portal.
-Each contractor can have many liaisons and each liaisons can have multiple contractors. It is a many to many relationship.
+Each contractor can have many liaisons and each liaisons can have multiple contractors. It is a many-to-many relationship.
 
 I will keep adding to its description as I figure it out.
 
@@ -34,7 +34,7 @@ I am hosting two projects - JobPortal.Web and JobPortal.Api on IIS. The advantag
 
 In my next chapter I will cover how to set up IIS to host two applications(projects) from same solution.
 
-**********************************************Chapter 1 Concludes******************************************************
+                             **********Chapter 1 Concludes**********
 
 
 
