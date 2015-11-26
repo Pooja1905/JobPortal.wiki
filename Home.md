@@ -20,14 +20,14 @@ I will keep adding to its description as I figure it out.
 
 I intend this to be a multi-tier application.
 I have broken this application down into the following projects under the same solution:
-** Solution: JobPortal **
-1.  JobPortal.Web(Set as my start-up project) - .NET MVC4 
-2.  JobPortal.Api - .NET MVC4 WebApi 
-3.  JobPortal.Entities - class library
-4.  JobPortal.Data - class library
-5.  JobPortal.Business - class library
+* **Solution: JobPortal**
+   *   JobPortal.Web(Set as my start-up project) - .NET MVC4 
+   *   JobPortal.Api - .NET MVC4 WebApi 
+   *   JobPortal.Entities(contains EF entities) - class library
+   *   JobPortal.Data(contains code to make DB calls using EF) - class library
+   *   JobPortal.Business - class library
 
-I am using Entity Framework 6.0 Code First Approach as my ORM.
+I am using Entity Framework 6.0 Code First Approach.
 
 I am using IIS to host my Application on my local machine.
 I am hosting two projects - JobPortal.Web and JobPortal.Api on IIS. The advantage is, I can make api calls from my JobPortal.Web project.
