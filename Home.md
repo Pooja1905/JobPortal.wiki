@@ -6,7 +6,7 @@ This a personal project I am working on, to improve my angular.js knowledge/skil
 
 **A little about the Job Portal project**.
 
-The Consulting firm has 2 types of employees (for the sake of this project).
+The Consulting firm has 2 types of employees (for the sake of this application).
 * Liaisons
 * Contractors
 
